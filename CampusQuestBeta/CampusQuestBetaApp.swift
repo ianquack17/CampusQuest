@@ -4,7 +4,7 @@ import SwiftUI
 struct CampusQuestBetaApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CustomMapTestView()
         }
     }
 }

@@ -70,6 +70,9 @@
 		8F7D4D012C18AF0100C51A01 /* Managers/FogRevealManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */; };
 		8F7D4D022C18AF0100C51A01 /* Views/MapFogLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */; };
 		A52C5BB32FDA5FDB006042B9 /* gvsu_test_one.usdc in Resources */ = {isa = PBXBuildFile; fileRef = A52C5BB22FDA5FDB006042B9 /* gvsu_test_one.usdc */; };
+		8F7D4E002C18B10100C51A01 /* CustomMapTestViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4E502C18B10100C51A01 /* CustomMapTestViewModel.swift */; };
+		8F7D4E012C18B10100C51A01 /* CustomCampusMapSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4E512C18B10100C51A01 /* CustomCampusMapSceneView.swift */; };
+		8F7D4E022C18B10100C51A01 /* CustomMapTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4E522C18B10100C51A01 /* CustomMapTestView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -139,6 +142,9 @@
 		8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/FogRevealManager.swift; sourceTree = "<group>"; };
 		8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MapFogLayer.swift; sourceTree = "<group>"; };
 		A52C5BB22FDA5FDB006042B9 /* gvsu_test_one.usdc */ = {isa = PBXFileReference; lastKnownFileType = file; path = gvsu_test_one.usdc; sourceTree = "<group>"; };
+		8F7D4E502C18B10100C51A01 /* CustomMapTestViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/CustomMapTestViewModel.swift; sourceTree = "<group>"; };
+		8F7D4E512C18B10100C51A01 /* CustomCampusMapSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CustomCampusMapSceneView.swift; sourceTree = "<group>"; };
+		8F7D4E522C18B10100C51A01 /* CustomMapTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CustomMapTestView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -233,6 +239,9 @@
 				8F7D4D502C18AF0100C51A01 /* Models/RevealPoint.swift */,
 				8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */,
 				8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */,
+				8F7D4E502C18B10100C51A01 /* CustomMapTestViewModel.swift */,
+				8F7D4E512C18B10100C51A01 /* CustomCampusMapSceneView.swift */,
+				8F7D4E522C18B10100C51A01 /* CustomMapTestView.swift */,
 				8F7D4A4D2C18A00100C51A01 /* Assets.xcassets */,
 				8F7D4A4E2C18A00100C51A01 /* Info.plist */,
 				8F7D4A532C18A00100C51A01 /* Preview Content */,
@@ -387,6 +396,9 @@
 				8F7D4D002C18AF0100C51A01 /* Models/RevealPoint.swift in Sources */,
 				8F7D4D012C18AF0100C51A01 /* Managers/FogRevealManager.swift in Sources */,
 				8F7D4D022C18AF0100C51A01 /* Views/MapFogLayer.swift in Sources */,
+				8F7D4E002C18B10100C51A01 /* CustomMapTestViewModel.swift in Sources */,
+				8F7D4E012C18B10100C51A01 /* CustomCampusMapSceneView.swift in Sources */,
+				8F7D4E022C18B10100C51A01 /* CustomMapTestView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
