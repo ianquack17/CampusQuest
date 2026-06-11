@@ -1,0 +1,589 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8F7D4A4F2C18A00100C51A01 /* CampusQuestBetaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A4A2C18A00100C51A01 /* CampusQuestBetaApp.swift */; };
+		8F7D4A502C18A00100C51A01 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A4B2C18A00100C51A01 /* ContentView.swift */; };
+		8F7D4A522C18A00100C51A01 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F7D4A4D2C18A00100C51A01 /* Assets.xcassets */; };
+		8F7D4A602C18A10100C51A01 /* Models/Quest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A702C18A10100C51A01 /* Models/Quest.swift */; };
+		8F7D4A612C18A10100C51A01 /* Managers/QuestManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A712C18A10100C51A01 /* Managers/QuestManager.swift */; };
+		8F7D4A622C18A10100C51A01 /* Managers/PlayerLocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A722C18A10100C51A01 /* Managers/PlayerLocationManager.swift */; };
+		8F7D4A632C18A10100C51A01 /* Debug/DebugMovementDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A732C18A10100C51A01 /* Debug/DebugMovementDirection.swift */; };
+		8F7D4A642C18A10100C51A01 /* ViewModels/QuestMapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A742C18A10100C51A01 /* ViewModels/QuestMapViewModel.swift */; };
+		8F7D4A672C18A10100C51A01 /* Debug/DebugMovementPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A772C18A10100C51A01 /* Debug/DebugMovementPanelView.swift */; };
+		8F7D4A802C18A30100C51A01 /* Models/QuestRewardEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A902C18A30100C51A01 /* Models/QuestRewardEvent.swift */; };
+		8F7D4A812C18A30100C51A01 /* Models/QuestProgressSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A912C18A30100C51A01 /* Models/QuestProgressSummary.swift */; };
+		8F7D4A822C18A30100C51A01 /* Views/GameTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A922C18A30100C51A01 /* Views/GameTheme.swift */; };
+		8F7D4A832C18A30100C51A01 /* Views/QuestIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A932C18A30100C51A01 /* Views/QuestIconView.swift */; };
+		8F7D4A842C18A30100C51A01 /* Views/QuestMarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A942C18A30100C51A01 /* Views/QuestMarkerView.swift */; };
+		8F7D4A852C18A30100C51A01 /* Views/PlayerHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A952C18A30100C51A01 /* Views/PlayerHUDView.swift */; };
+		8F7D4A862C18A30100C51A01 /* Views/QuestCompletionRewardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4A962C18A30100C51A01 /* Views/QuestCompletionRewardView.swift */; };
+		8F7D4AA02C18A50100C51A01 /* Models/PlayerProgressSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB02C18A50100C51A01 /* Models/PlayerProgressSummary.swift */; };
+		8F7D4AA12C18A50100C51A01 /* Views/AnchorMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB12C18A50100C51A01 /* Views/AnchorMenuView.swift */; };
+		8F7D4AA22C18A50100C51A01 /* Views/QuestCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB22C18A50100C51A01 /* Views/QuestCardView.swift */; };
+		8F7D4AA32C18A50100C51A01 /* Views/QuestDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB32C18A50100C51A01 /* Views/QuestDetailSheet.swift */; };
+		8F7D4AA42C18A50100C51A01 /* Views/DiscoveryLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB42C18A50100C51A01 /* Views/DiscoveryLogView.swift */; };
+		8F7D4AA52C18A50100C51A01 /* Views/GamePlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AB52C18A50100C51A01 /* Views/GamePlaceholderView.swift */; };
+		8F7D4AC02C18A70100C51A01 /* Models/Discovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD02C18A70100C51A01 /* Models/Discovery.swift */; };
+		8F7D4AC12C18A70100C51A01 /* Models/DiscoveryProgressSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD12C18A70100C51A01 /* Models/DiscoveryProgressSummary.swift */; };
+		8F7D4AC22C18A70100C51A01 /* Models/DiscoveryUnlockEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD22C18A70100C51A01 /* Models/DiscoveryUnlockEvent.swift */; };
+		8F7D4AC32C18A70100C51A01 /* Managers/DiscoveryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD32C18A70100C51A01 /* Managers/DiscoveryManager.swift */; };
+		8F7D4AC42C18A70100C51A01 /* Views/DiscoveryMarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD42C18A70100C51A01 /* Views/DiscoveryMarkerView.swift */; };
+		8F7D4AC52C18A70100C51A01 /* Views/DiscoveryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD52C18A70100C51A01 /* Views/DiscoveryCardView.swift */; };
+		8F7D4AC62C18A70100C51A01 /* Views/DiscoveryCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD62C18A70100C51A01 /* Views/DiscoveryCollectionView.swift */; };
+		8F7D4AC72C18A70100C51A01 /* Views/DiscoveryUnlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AD72C18A70100C51A01 /* Views/DiscoveryUnlockView.swift */; };
+		8F7D4AE02C18A90100C51A01 /* Models/HarborCosmetic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF02C18A90100C51A01 /* Models/HarborCosmetic.swift */; };
+		8F7D4AE12C18A90100C51A01 /* Models/HarborLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF12C18A90100C51A01 /* Models/HarborLocation.swift */; };
+		8F7D4AE22C18A90100C51A01 /* Models/SurveyRewardEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF22C18A90100C51A01 /* Models/SurveyRewardEvent.swift */; };
+		8F7D4AE32C18A90100C51A01 /* Managers/CurrencyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF32C18A90100C51A01 /* Managers/CurrencyManager.swift */; };
+		8F7D4AE42C18A90100C51A01 /* Managers/SurveyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF42C18A90100C51A01 /* Managers/SurveyManager.swift */; };
+		8F7D4AE52C18A90100C51A01 /* Managers/HarborManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF52C18A90100C51A01 /* Managers/HarborManager.swift */; };
+		8F7D4AE62C18A90100C51A01 /* Views/DiscoveryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF62C18A90100C51A01 /* Views/DiscoveryDetailView.swift */; };
+		8F7D4AE72C18A90100C51A01 /* Views/HarborMarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF72C18A90100C51A01 /* Views/HarborMarkerView.swift */; };
+		8F7D4AE82C18A90100C51A01 /* Views/SurveyRewardToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF82C18A90100C51A01 /* Views/SurveyRewardToastView.swift */; };
+		8F7D4AE92C18A90100C51A01 /* Views/CosmeticShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AF92C18A90100C51A01 /* Views/CosmeticShopView.swift */; };
+		8F7D4AEA2C18A90100C51A01 /* Views/HarborView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4AFA2C18A90100C51A01 /* Views/HarborView.swift */; };
+		8F7D4B002C18AB0100C51A01 /* Models/Team.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B102C18AB0100C51A01 /* Models/Team.swift */; };
+		8F7D4B012C18AB0100C51A01 /* Models/District.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B112C18AB0100C51A01 /* Models/District.swift */; };
+		8F7D4B022C18AB0100C51A01 /* Models/TerritoryEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B122C18AB0100C51A01 /* Models/TerritoryEvent.swift */; };
+		8F7D4B032C18AB0100C51A01 /* Managers/TeamManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B132C18AB0100C51A01 /* Managers/TeamManager.swift */; };
+		8F7D4B042C18AB0100C51A01 /* Managers/TerritoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B142C18AB0100C51A01 /* Managers/TerritoryManager.swift */; };
+		8F7D4B052C18AB0100C51A01 /* Views/TeamSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B152C18AB0100C51A01 /* Views/TeamSelectionView.swift */; };
+		8F7D4B062C18AB0100C51A01 /* Views/DistrictCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B162C18AB0100C51A01 /* Views/DistrictCardView.swift */; };
+		8F7D4B072C18AB0100C51A01 /* Views/CommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4B172C18AB0100C51A01 /* Views/CommandCenterView.swift */; };
+		8F7D4C002C18AD0100C51A01 /* Models/ExplorationTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C502C18AD0100C51A01 /* Models/ExplorationTile.swift */; };
+		8F7D4C012C18AD0100C51A01 /* Models/ExplorationProgressSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C512C18AD0100C51A01 /* Models/ExplorationProgressSummary.swift */; };
+		8F7D4C022C18AD0100C51A01 /* Models/ExplorationDiscoveryEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C522C18AD0100C51A01 /* Models/ExplorationDiscoveryEvent.swift */; };
+		8F7D4C032C18AD0100C51A01 /* Models/Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C532C18AD0100C51A01 /* Models/Achievement.swift */; };
+		8F7D4C042C18AD0100C51A01 /* Managers/ExplorationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C542C18AD0100C51A01 /* Managers/ExplorationManager.swift */; };
+		8F7D4C052C18AD0100C51A01 /* Managers/AchievementManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C552C18AD0100C51A01 /* Managers/AchievementManager.swift */; };
+		8F7D4C062C18AD0100C51A01 /* Views/ExplorationDiscoveryToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C562C18AD0100C51A01 /* Views/ExplorationDiscoveryToastView.swift */; };
+		8F7D4C072C18AD0100C51A01 /* Views/ExplorationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C572C18AD0100C51A01 /* Views/ExplorationView.swift */; };
+		8F7D4C082C18AD0100C51A01 /* Views/ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C582C18AD0100C51A01 /* Views/ProfileView.swift */; };
+		8F7D4C092C18AD0100C51A01 /* Managers/FogOfWarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4C592C18AD0100C51A01 /* Managers/FogOfWarManager.swift */; };
+		8F7D4D002C18AF0100C51A01 /* Models/RevealPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4D502C18AF0100C51A01 /* Models/RevealPoint.swift */; };
+		8F7D4D012C18AF0100C51A01 /* Managers/FogRevealManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */; };
+		8F7D4D022C18AF0100C51A01 /* Views/MapFogLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */; };
+		A52C5BB32FDA5FDB006042B9 /* gvsu_test_one.usdc in Resources */ = {isa = PBXBuildFile; fileRef = A52C5BB22FDA5FDB006042B9 /* gvsu_test_one.usdc */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8F7D4A462C18A00100C51A01 /* CampusQuestBeta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CampusQuestBeta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F7D4A4A2C18A00100C51A01 /* CampusQuestBetaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampusQuestBetaApp.swift; sourceTree = "<group>"; };
+		8F7D4A4B2C18A00100C51A01 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8F7D4A4D2C18A00100C51A01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8F7D4A4E2C18A00100C51A01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8F7D4A532C18A00100C51A01 /* Preview Content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Preview Content"; sourceTree = "<group>"; };
+		8F7D4A702C18A10100C51A01 /* Models/Quest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Quest.swift; sourceTree = "<group>"; };
+		8F7D4A712C18A10100C51A01 /* Managers/QuestManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/QuestManager.swift; sourceTree = "<group>"; };
+		8F7D4A722C18A10100C51A01 /* Managers/PlayerLocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/PlayerLocationManager.swift; sourceTree = "<group>"; };
+		8F7D4A732C18A10100C51A01 /* Debug/DebugMovementDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Debug/DebugMovementDirection.swift; sourceTree = "<group>"; };
+		8F7D4A742C18A10100C51A01 /* ViewModels/QuestMapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/QuestMapViewModel.swift; sourceTree = "<group>"; };
+		8F7D4A772C18A10100C51A01 /* Debug/DebugMovementPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Debug/DebugMovementPanelView.swift; sourceTree = "<group>"; };
+		8F7D4A902C18A30100C51A01 /* Models/QuestRewardEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/QuestRewardEvent.swift; sourceTree = "<group>"; };
+		8F7D4A912C18A30100C51A01 /* Models/QuestProgressSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/QuestProgressSummary.swift; sourceTree = "<group>"; };
+		8F7D4A922C18A30100C51A01 /* Views/GameTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/GameTheme.swift; sourceTree = "<group>"; };
+		8F7D4A932C18A30100C51A01 /* Views/QuestIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuestIconView.swift; sourceTree = "<group>"; };
+		8F7D4A942C18A30100C51A01 /* Views/QuestMarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuestMarkerView.swift; sourceTree = "<group>"; };
+		8F7D4A952C18A30100C51A01 /* Views/PlayerHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/PlayerHUDView.swift; sourceTree = "<group>"; };
+		8F7D4A962C18A30100C51A01 /* Views/QuestCompletionRewardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuestCompletionRewardView.swift; sourceTree = "<group>"; };
+		8F7D4AB02C18A50100C51A01 /* Models/PlayerProgressSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/PlayerProgressSummary.swift; sourceTree = "<group>"; };
+		8F7D4AB12C18A50100C51A01 /* Views/AnchorMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AnchorMenuView.swift; sourceTree = "<group>"; };
+		8F7D4AB22C18A50100C51A01 /* Views/QuestCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuestCardView.swift; sourceTree = "<group>"; };
+		8F7D4AB32C18A50100C51A01 /* Views/QuestDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuestDetailSheet.swift; sourceTree = "<group>"; };
+		8F7D4AB42C18A50100C51A01 /* Views/DiscoveryLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryLogView.swift; sourceTree = "<group>"; };
+		8F7D4AB52C18A50100C51A01 /* Views/GamePlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/GamePlaceholderView.swift; sourceTree = "<group>"; };
+		8F7D4AD02C18A70100C51A01 /* Models/Discovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Discovery.swift; sourceTree = "<group>"; };
+		8F7D4AD12C18A70100C51A01 /* Models/DiscoveryProgressSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/DiscoveryProgressSummary.swift; sourceTree = "<group>"; };
+		8F7D4AD22C18A70100C51A01 /* Models/DiscoveryUnlockEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/DiscoveryUnlockEvent.swift; sourceTree = "<group>"; };
+		8F7D4AD32C18A70100C51A01 /* Managers/DiscoveryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/DiscoveryManager.swift; sourceTree = "<group>"; };
+		8F7D4AD42C18A70100C51A01 /* Views/DiscoveryMarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryMarkerView.swift; sourceTree = "<group>"; };
+		8F7D4AD52C18A70100C51A01 /* Views/DiscoveryCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryCardView.swift; sourceTree = "<group>"; };
+		8F7D4AD62C18A70100C51A01 /* Views/DiscoveryCollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryCollectionView.swift; sourceTree = "<group>"; };
+		8F7D4AD72C18A70100C51A01 /* Views/DiscoveryUnlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryUnlockView.swift; sourceTree = "<group>"; };
+		8F7D4AF02C18A90100C51A01 /* Models/HarborCosmetic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/HarborCosmetic.swift; sourceTree = "<group>"; };
+		8F7D4AF12C18A90100C51A01 /* Models/HarborLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/HarborLocation.swift; sourceTree = "<group>"; };
+		8F7D4AF22C18A90100C51A01 /* Models/SurveyRewardEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SurveyRewardEvent.swift; sourceTree = "<group>"; };
+		8F7D4AF32C18A90100C51A01 /* Managers/CurrencyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/CurrencyManager.swift; sourceTree = "<group>"; };
+		8F7D4AF42C18A90100C51A01 /* Managers/SurveyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/SurveyManager.swift; sourceTree = "<group>"; };
+		8F7D4AF52C18A90100C51A01 /* Managers/HarborManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/HarborManager.swift; sourceTree = "<group>"; };
+		8F7D4AF62C18A90100C51A01 /* Views/DiscoveryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DiscoveryDetailView.swift; sourceTree = "<group>"; };
+		8F7D4AF72C18A90100C51A01 /* Views/HarborMarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/HarborMarkerView.swift; sourceTree = "<group>"; };
+		8F7D4AF82C18A90100C51A01 /* Views/SurveyRewardToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SurveyRewardToastView.swift; sourceTree = "<group>"; };
+		8F7D4AF92C18A90100C51A01 /* Views/CosmeticShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CosmeticShopView.swift; sourceTree = "<group>"; };
+		8F7D4AFA2C18A90100C51A01 /* Views/HarborView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/HarborView.swift; sourceTree = "<group>"; };
+		8F7D4B102C18AB0100C51A01 /* Models/Team.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Team.swift; sourceTree = "<group>"; };
+		8F7D4B112C18AB0100C51A01 /* Models/District.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/District.swift; sourceTree = "<group>"; };
+		8F7D4B122C18AB0100C51A01 /* Models/TerritoryEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/TerritoryEvent.swift; sourceTree = "<group>"; };
+		8F7D4B132C18AB0100C51A01 /* Managers/TeamManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/TeamManager.swift; sourceTree = "<group>"; };
+		8F7D4B142C18AB0100C51A01 /* Managers/TerritoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/TerritoryManager.swift; sourceTree = "<group>"; };
+		8F7D4B152C18AB0100C51A01 /* Views/TeamSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TeamSelectionView.swift; sourceTree = "<group>"; };
+		8F7D4B162C18AB0100C51A01 /* Views/DistrictCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DistrictCardView.swift; sourceTree = "<group>"; };
+		8F7D4B172C18AB0100C51A01 /* Views/CommandCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CommandCenterView.swift; sourceTree = "<group>"; };
+		8F7D4C502C18AD0100C51A01 /* Models/ExplorationTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ExplorationTile.swift; sourceTree = "<group>"; };
+		8F7D4C512C18AD0100C51A01 /* Models/ExplorationProgressSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ExplorationProgressSummary.swift; sourceTree = "<group>"; };
+		8F7D4C522C18AD0100C51A01 /* Models/ExplorationDiscoveryEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ExplorationDiscoveryEvent.swift; sourceTree = "<group>"; };
+		8F7D4C532C18AD0100C51A01 /* Models/Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Achievement.swift; sourceTree = "<group>"; };
+		8F7D4C542C18AD0100C51A01 /* Managers/ExplorationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/ExplorationManager.swift; sourceTree = "<group>"; };
+		8F7D4C552C18AD0100C51A01 /* Managers/AchievementManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/AchievementManager.swift; sourceTree = "<group>"; };
+		8F7D4C562C18AD0100C51A01 /* Views/ExplorationDiscoveryToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ExplorationDiscoveryToastView.swift; sourceTree = "<group>"; };
+		8F7D4C572C18AD0100C51A01 /* Views/ExplorationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ExplorationView.swift; sourceTree = "<group>"; };
+		8F7D4C582C18AD0100C51A01 /* Views/ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ProfileView.swift; sourceTree = "<group>"; };
+		8F7D4C592C18AD0100C51A01 /* Managers/FogOfWarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/FogOfWarManager.swift; sourceTree = "<group>"; };
+		8F7D4D502C18AF0100C51A01 /* Models/RevealPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/RevealPoint.swift; sourceTree = "<group>"; };
+		8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Managers/FogRevealManager.swift; sourceTree = "<group>"; };
+		8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MapFogLayer.swift; sourceTree = "<group>"; };
+		A52C5BB22FDA5FDB006042B9 /* gvsu_test_one.usdc */ = {isa = PBXFileReference; lastKnownFileType = file; path = gvsu_test_one.usdc; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8F7D4A432C18A00100C51A01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8F7D4A3C2C18A00100C51A01 = {
+			isa = PBXGroup;
+			children = (
+				8F7D4A482C18A00100C51A01 /* CampusQuestBeta */,
+				8F7D4A472C18A00100C51A01 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8F7D4A472C18A00100C51A01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F7D4A462C18A00100C51A01 /* CampusQuestBeta.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F7D4A482C18A00100C51A01 /* CampusQuestBeta */ = {
+			isa = PBXGroup;
+			children = (
+				A52C5BB02FDA5F7F006042B9 /* Resources */,
+				8F7D4A4A2C18A00100C51A01 /* CampusQuestBetaApp.swift */,
+				8F7D4A4B2C18A00100C51A01 /* ContentView.swift */,
+				8F7D4A702C18A10100C51A01 /* Models/Quest.swift */,
+				8F7D4A712C18A10100C51A01 /* Managers/QuestManager.swift */,
+				8F7D4A722C18A10100C51A01 /* Managers/PlayerLocationManager.swift */,
+				8F7D4A732C18A10100C51A01 /* Debug/DebugMovementDirection.swift */,
+				8F7D4A742C18A10100C51A01 /* ViewModels/QuestMapViewModel.swift */,
+				8F7D4A772C18A10100C51A01 /* Debug/DebugMovementPanelView.swift */,
+				8F7D4A902C18A30100C51A01 /* Models/QuestRewardEvent.swift */,
+				8F7D4A912C18A30100C51A01 /* Models/QuestProgressSummary.swift */,
+				8F7D4A922C18A30100C51A01 /* Views/GameTheme.swift */,
+				8F7D4A932C18A30100C51A01 /* Views/QuestIconView.swift */,
+				8F7D4A942C18A30100C51A01 /* Views/QuestMarkerView.swift */,
+				8F7D4A952C18A30100C51A01 /* Views/PlayerHUDView.swift */,
+				8F7D4A962C18A30100C51A01 /* Views/QuestCompletionRewardView.swift */,
+				8F7D4AB02C18A50100C51A01 /* Models/PlayerProgressSummary.swift */,
+				8F7D4AB12C18A50100C51A01 /* Views/AnchorMenuView.swift */,
+				8F7D4AB22C18A50100C51A01 /* Views/QuestCardView.swift */,
+				8F7D4AB32C18A50100C51A01 /* Views/QuestDetailSheet.swift */,
+				8F7D4AB42C18A50100C51A01 /* Views/DiscoveryLogView.swift */,
+				8F7D4AB52C18A50100C51A01 /* Views/GamePlaceholderView.swift */,
+				8F7D4AD02C18A70100C51A01 /* Models/Discovery.swift */,
+				8F7D4AD12C18A70100C51A01 /* Models/DiscoveryProgressSummary.swift */,
+				8F7D4AD22C18A70100C51A01 /* Models/DiscoveryUnlockEvent.swift */,
+				8F7D4AD32C18A70100C51A01 /* Managers/DiscoveryManager.swift */,
+				8F7D4AD42C18A70100C51A01 /* Views/DiscoveryMarkerView.swift */,
+				8F7D4AD52C18A70100C51A01 /* Views/DiscoveryCardView.swift */,
+				8F7D4AD62C18A70100C51A01 /* Views/DiscoveryCollectionView.swift */,
+				8F7D4AD72C18A70100C51A01 /* Views/DiscoveryUnlockView.swift */,
+				8F7D4AF02C18A90100C51A01 /* Models/HarborCosmetic.swift */,
+				8F7D4AF12C18A90100C51A01 /* Models/HarborLocation.swift */,
+				8F7D4AF22C18A90100C51A01 /* Models/SurveyRewardEvent.swift */,
+				8F7D4AF32C18A90100C51A01 /* Managers/CurrencyManager.swift */,
+				8F7D4AF42C18A90100C51A01 /* Managers/SurveyManager.swift */,
+				8F7D4AF52C18A90100C51A01 /* Managers/HarborManager.swift */,
+				8F7D4AF62C18A90100C51A01 /* Views/DiscoveryDetailView.swift */,
+				8F7D4AF72C18A90100C51A01 /* Views/HarborMarkerView.swift */,
+				8F7D4AF82C18A90100C51A01 /* Views/SurveyRewardToastView.swift */,
+				8F7D4AF92C18A90100C51A01 /* Views/CosmeticShopView.swift */,
+				8F7D4AFA2C18A90100C51A01 /* Views/HarborView.swift */,
+				8F7D4B102C18AB0100C51A01 /* Models/Team.swift */,
+				8F7D4B112C18AB0100C51A01 /* Models/District.swift */,
+				8F7D4B122C18AB0100C51A01 /* Models/TerritoryEvent.swift */,
+				8F7D4B132C18AB0100C51A01 /* Managers/TeamManager.swift */,
+				8F7D4B142C18AB0100C51A01 /* Managers/TerritoryManager.swift */,
+				8F7D4B152C18AB0100C51A01 /* Views/TeamSelectionView.swift */,
+				8F7D4B162C18AB0100C51A01 /* Views/DistrictCardView.swift */,
+				8F7D4B172C18AB0100C51A01 /* Views/CommandCenterView.swift */,
+				8F7D4C502C18AD0100C51A01 /* Models/ExplorationTile.swift */,
+				8F7D4C512C18AD0100C51A01 /* Models/ExplorationProgressSummary.swift */,
+				8F7D4C522C18AD0100C51A01 /* Models/ExplorationDiscoveryEvent.swift */,
+				8F7D4C532C18AD0100C51A01 /* Models/Achievement.swift */,
+				8F7D4C542C18AD0100C51A01 /* Managers/ExplorationManager.swift */,
+				8F7D4C552C18AD0100C51A01 /* Managers/AchievementManager.swift */,
+				8F7D4C592C18AD0100C51A01 /* Managers/FogOfWarManager.swift */,
+				8F7D4C562C18AD0100C51A01 /* Views/ExplorationDiscoveryToastView.swift */,
+				8F7D4C572C18AD0100C51A01 /* Views/ExplorationView.swift */,
+				8F7D4C582C18AD0100C51A01 /* Views/ProfileView.swift */,
+				8F7D4D502C18AF0100C51A01 /* Models/RevealPoint.swift */,
+				8F7D4D512C18AF0100C51A01 /* Managers/FogRevealManager.swift */,
+				8F7D4D522C18AF0100C51A01 /* Views/MapFogLayer.swift */,
+				8F7D4A4D2C18A00100C51A01 /* Assets.xcassets */,
+				8F7D4A4E2C18A00100C51A01 /* Info.plist */,
+				8F7D4A532C18A00100C51A01 /* Preview Content */,
+			);
+			path = CampusQuestBeta;
+			sourceTree = "<group>";
+		};
+		A52C5BB02FDA5F7F006042B9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A52C5BB12FDA5F89006042B9 /* Models */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A52C5BB12FDA5F89006042B9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A52C5BB22FDA5FDB006042B9 /* gvsu_test_one.usdc */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8F7D4A452C18A00100C51A01 /* CampusQuestBeta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F7D4A5A2C18A00100C51A01 /* Build configuration list for PBXNativeTarget "CampusQuestBeta" */;
+			buildPhases = (
+				8F7D4A422C18A00100C51A01 /* Sources */,
+				8F7D4A432C18A00100C51A01 /* Frameworks */,
+				8F7D4A442C18A00100C51A01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CampusQuestBeta;
+			productName = CampusQuestBeta;
+			productReference = 8F7D4A462C18A00100C51A01 /* CampusQuestBeta.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F7D4A3D2C18A00100C51A01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					8F7D4A452C18A00100C51A01 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 8F7D4A402C18A00100C51A01 /* Build configuration list for PBXProject "CampusQuestBeta" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8F7D4A3C2C18A00100C51A01;
+			productRefGroup = 8F7D4A472C18A00100C51A01 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8F7D4A452C18A00100C51A01 /* CampusQuestBeta */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8F7D4A442C18A00100C51A01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A52C5BB32FDA5FDB006042B9 /* gvsu_test_one.usdc in Resources */,
+				8F7D4A522C18A00100C51A01 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8F7D4A422C18A00100C51A01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F7D4A4F2C18A00100C51A01 /* CampusQuestBetaApp.swift in Sources */,
+				8F7D4A502C18A00100C51A01 /* ContentView.swift in Sources */,
+				8F7D4A602C18A10100C51A01 /* Models/Quest.swift in Sources */,
+				8F7D4A612C18A10100C51A01 /* Managers/QuestManager.swift in Sources */,
+				8F7D4A622C18A10100C51A01 /* Managers/PlayerLocationManager.swift in Sources */,
+				8F7D4A632C18A10100C51A01 /* Debug/DebugMovementDirection.swift in Sources */,
+				8F7D4A642C18A10100C51A01 /* ViewModels/QuestMapViewModel.swift in Sources */,
+				8F7D4A672C18A10100C51A01 /* Debug/DebugMovementPanelView.swift in Sources */,
+				8F7D4A802C18A30100C51A01 /* Models/QuestRewardEvent.swift in Sources */,
+				8F7D4A812C18A30100C51A01 /* Models/QuestProgressSummary.swift in Sources */,
+				8F7D4A822C18A30100C51A01 /* Views/GameTheme.swift in Sources */,
+				8F7D4A832C18A30100C51A01 /* Views/QuestIconView.swift in Sources */,
+				8F7D4A842C18A30100C51A01 /* Views/QuestMarkerView.swift in Sources */,
+				8F7D4A852C18A30100C51A01 /* Views/PlayerHUDView.swift in Sources */,
+				8F7D4A862C18A30100C51A01 /* Views/QuestCompletionRewardView.swift in Sources */,
+				8F7D4AA02C18A50100C51A01 /* Models/PlayerProgressSummary.swift in Sources */,
+				8F7D4AA12C18A50100C51A01 /* Views/AnchorMenuView.swift in Sources */,
+				8F7D4AA22C18A50100C51A01 /* Views/QuestCardView.swift in Sources */,
+				8F7D4AA32C18A50100C51A01 /* Views/QuestDetailSheet.swift in Sources */,
+				8F7D4AA42C18A50100C51A01 /* Views/DiscoveryLogView.swift in Sources */,
+				8F7D4AA52C18A50100C51A01 /* Views/GamePlaceholderView.swift in Sources */,
+				8F7D4AC02C18A70100C51A01 /* Models/Discovery.swift in Sources */,
+				8F7D4AC12C18A70100C51A01 /* Models/DiscoveryProgressSummary.swift in Sources */,
+				8F7D4AC22C18A70100C51A01 /* Models/DiscoveryUnlockEvent.swift in Sources */,
+				8F7D4AC32C18A70100C51A01 /* Managers/DiscoveryManager.swift in Sources */,
+				8F7D4AC42C18A70100C51A01 /* Views/DiscoveryMarkerView.swift in Sources */,
+				8F7D4AC52C18A70100C51A01 /* Views/DiscoveryCardView.swift in Sources */,
+				8F7D4AC62C18A70100C51A01 /* Views/DiscoveryCollectionView.swift in Sources */,
+				8F7D4AC72C18A70100C51A01 /* Views/DiscoveryUnlockView.swift in Sources */,
+				8F7D4AE02C18A90100C51A01 /* Models/HarborCosmetic.swift in Sources */,
+				8F7D4AE12C18A90100C51A01 /* Models/HarborLocation.swift in Sources */,
+				8F7D4AE22C18A90100C51A01 /* Models/SurveyRewardEvent.swift in Sources */,
+				8F7D4AE32C18A90100C51A01 /* Managers/CurrencyManager.swift in Sources */,
+				8F7D4AE42C18A90100C51A01 /* Managers/SurveyManager.swift in Sources */,
+				8F7D4AE52C18A90100C51A01 /* Managers/HarborManager.swift in Sources */,
+				8F7D4AE62C18A90100C51A01 /* Views/DiscoveryDetailView.swift in Sources */,
+				8F7D4AE72C18A90100C51A01 /* Views/HarborMarkerView.swift in Sources */,
+				8F7D4AE82C18A90100C51A01 /* Views/SurveyRewardToastView.swift in Sources */,
+				8F7D4AE92C18A90100C51A01 /* Views/CosmeticShopView.swift in Sources */,
+				8F7D4AEA2C18A90100C51A01 /* Views/HarborView.swift in Sources */,
+				8F7D4B002C18AB0100C51A01 /* Models/Team.swift in Sources */,
+				8F7D4B012C18AB0100C51A01 /* Models/District.swift in Sources */,
+				8F7D4B022C18AB0100C51A01 /* Models/TerritoryEvent.swift in Sources */,
+				8F7D4B032C18AB0100C51A01 /* Managers/TeamManager.swift in Sources */,
+				8F7D4B042C18AB0100C51A01 /* Managers/TerritoryManager.swift in Sources */,
+				8F7D4B052C18AB0100C51A01 /* Views/TeamSelectionView.swift in Sources */,
+				8F7D4B062C18AB0100C51A01 /* Views/DistrictCardView.swift in Sources */,
+				8F7D4B072C18AB0100C51A01 /* Views/CommandCenterView.swift in Sources */,
+				8F7D4C002C18AD0100C51A01 /* Models/ExplorationTile.swift in Sources */,
+				8F7D4C012C18AD0100C51A01 /* Models/ExplorationProgressSummary.swift in Sources */,
+				8F7D4C022C18AD0100C51A01 /* Models/ExplorationDiscoveryEvent.swift in Sources */,
+				8F7D4C032C18AD0100C51A01 /* Models/Achievement.swift in Sources */,
+				8F7D4C042C18AD0100C51A01 /* Managers/ExplorationManager.swift in Sources */,
+				8F7D4C052C18AD0100C51A01 /* Managers/AchievementManager.swift in Sources */,
+				8F7D4C092C18AD0100C51A01 /* Managers/FogOfWarManager.swift in Sources */,
+				8F7D4C062C18AD0100C51A01 /* Views/ExplorationDiscoveryToastView.swift in Sources */,
+				8F7D4C072C18AD0100C51A01 /* Views/ExplorationView.swift in Sources */,
+				8F7D4C082C18AD0100C51A01 /* Views/ProfileView.swift in Sources */,
+				8F7D4D002C18AF0100C51A01 /* Models/RevealPoint.swift in Sources */,
+				8F7D4D012C18AF0100C51A01 /* Managers/FogRevealManager.swift in Sources */,
+				8F7D4D022C18AF0100C51A01 /* Views/MapFogLayer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8F7D4A542C18A00100C51A01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ZQ53FM53G5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8F7D4A552C18A00100C51A01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ZQ53FM53G5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8F7D4A5B2C18A00100C51A01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CampusQuestBeta/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CampusQuestBeta/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianquack.CampusQuestBeta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8F7D4A5C2C18A00100C51A01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CampusQuestBeta/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CampusQuestBeta/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianquack.CampusQuestBeta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8F7D4A402C18A00100C51A01 /* Build configuration list for PBXProject "CampusQuestBeta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F7D4A542C18A00100C51A01 /* Debug */,
+				8F7D4A552C18A00100C51A01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F7D4A5A2C18A00100C51A01 /* Build configuration list for PBXNativeTarget "CampusQuestBeta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F7D4A5B2C18A00100C51A01 /* Debug */,
+				8F7D4A5C2C18A00100C51A01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F7D4A3D2C18A00100C51A01 /* Project object */;
+}
